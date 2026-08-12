@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "promptstash"
+version = "0.1.0"
+description = "Your Personal AI Prompt Library — Organize, Search, and Reuse Prompts Across AI Coding Agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    { name = "PromptStash Contributors", email = "hello@promptstash.dev" }
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities"
+]
+dependencies = [
+    "click>=8.0",
+    "pyyaml>=6.0",
+    "rich>=13.0"
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.0"]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "isort>=5.0",
+    "mypy>=1.0"
+]
+
+[project.scripts]
+promptstash = "promptstash.cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/promptstash/promptstash"
+Repository = "https://github.com/promptstash/promptstash"
+Issues = "https://github.com/promptstash/promptstash/issues"

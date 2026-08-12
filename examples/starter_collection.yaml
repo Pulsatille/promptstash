@@ -1,0 +1,113 @@
+collection: Starter Pack
+description: Essential prompts for everyday coding tasks
+prompts:
+  - title: Code Review Helper
+    description: A prompt to perform in-depth code reviews
+    category: review
+    tags: [review, best-practices, clean-code]
+    content: |
+      You are an expert software engineer. Review the following code snippet.
+      Focus on:
+      1. Code readability and clean code principles
+      2. Performance optimizations
+      3. Security vulnerabilities
+      4. Edge cases not handled
+      
+      Code to review:
+      ```{{language}}
+      {{code}}
+      ```
+      
+      Provide actionable feedback and a refactored version of the code.
+
+  - title: Debug Assistant
+    description: Analyze errors and stack traces
+    category: debugging
+    tags: [debug, errors, stacktrace]
+    content: |
+      I am encountering the following error in my code:
+      
+      ```
+      {{error_message}}
+      ```
+      
+      Here is the relevant code snippet:
+      
+      ```{{language}}
+      {{code}}
+      ```
+      
+      Please explain why this error is happening and how to fix it.
+
+  - title: Test Generator
+    description: Generate comprehensive unit tests
+    category: testing
+    tags: [testing, unit-test, qa]
+    content: |
+      Write comprehensive unit tests for the following {{language}} code.
+      Use the {{test_framework}} framework.
+      Include tests for normal execution paths, edge cases, and failure modes.
+      
+      ```{{language}}
+      {{code}}
+      ```
+
+  - title: Documentation Writer
+    description: Generate clear documentation and docstrings
+    category: documentation
+    tags: [docs, docstrings]
+    content: |
+      Add comprehensive documentation to the following {{language}} code.
+      Follow the standard documentation guidelines for this language (e.g., JSDoc, Google Python Docstring).
+      
+      ```{{language}}
+      {{code}}
+      ```
+
+  - title: Refactoring Advisor
+    description: Suggest ways to refactor complex code
+    category: architecture
+    tags: [refactor, design-patterns]
+    content: |
+      Analyze this code snippet. It works, but it feels messy or inefficient.
+      Suggest how to refactor it to make it more elegant, maintainable, and aligned with SOLID principles.
+      
+      ```{{language}}
+      {{code}}
+      ```
+
+  - title: API Design Helper
+    description: Help design RESTful or GraphQL APIs
+    category: architecture
+    tags: [api, rest, design]
+    content: |
+      I need to design an API for the following feature/domain: {{domain_description}}
+      
+      Please propose:
+      1. RESTful endpoints (methods and paths)
+      2. Request and response payloads (in JSON)
+      3. Potential edge cases or error codes to handle
+
+  - title: Git Commit Message Generator
+    description: Generate a good git commit message
+    category: git
+    tags: [git, commit]
+    content: |
+      Based on the following `git diff`, generate a clear, concise, and standard conventional commit message.
+      Include a short summary and a detailed bulleted list of changes.
+      
+      ```diff
+      {{git_diff}}
+      ```
+
+  - title: Performance Optimizer
+    description: Analyze code for performance bottlenecks
+    category: optimization
+    tags: [performance, speed, scaling]
+    content: |
+      Review the following {{language}} code for performance bottlenecks.
+      Suggest optimizations regarding time complexity (Big O) and memory usage.
+      
+      ```{{language}}
+      {{code}}
+      ```

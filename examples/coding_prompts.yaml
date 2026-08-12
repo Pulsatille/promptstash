@@ -1,0 +1,62 @@
+collection: Language Specific Helpers
+description: Specialized prompts for specific programming languages
+prompts:
+  - title: Python Error Handler
+    description: Add robust error handling to Python code
+    category: python
+    tags: [python, error-handling, exceptions]
+    content: |
+      Improve the error handling in this Python code.
+      Add specific exception blocks rather than a broad `except Exception:` and log the errors gracefully using the `logging` module.
+      
+      ```python
+      {{code}}
+      ```
+
+  - title: JavaScript Async Debugger
+    description: Help fix Promise and async/await issues in JS
+    category: javascript
+    tags: [javascript, async, promises, nodejs]
+    content: |
+      I am having issues with asynchronous execution in this JavaScript code. 
+      It seems like there's a race condition or an unhandled promise rejection.
+      Please analyze and fix the async/await flow.
+      
+      ```javascript
+      {{code}}
+      ```
+
+  - title: SQL Query Optimizer
+    description: Optimize slow SQL queries
+    category: database
+    tags: [sql, database, performance]
+    content: |
+      Optimize the following SQL query for a {{db_engine}} database.
+      Suggest any necessary indexes that would speed up this query.
+      
+      ```sql
+      {{sql_query}}
+      ```
+
+  - title: Rust Lifetime Helper
+    description: Help resolve complex Rust borrow checker issues
+    category: rust
+    tags: [rust, lifetimes, borrow-checker]
+    content: |
+      The Rust borrow checker is complaining about lifetimes in this code snippet.
+      Explain why the compiler is rejecting it and show how to fix the lifetime annotations or ownership structure.
+      
+      ```rust
+      {{code}}
+      ```
+
+  - title: TypeScript Type Helper
+    description: Create robust TS interfaces and types
+    category: typescript
+    tags: [typescript, types, interfaces]
+    content: |
+      Create strict and robust TypeScript types or interfaces for the following JSON data structure or description:
+      
+      {{data_description}}
+      
+      Use advanced types (like Utility Types, Union types, or Generics) if appropriate.
